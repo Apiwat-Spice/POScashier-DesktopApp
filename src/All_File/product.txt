@@ -1,0 +1,13 @@
+8850424001679,Coppppp,20
+8850267112228,Lactasoy,19
+001,Apple,10.0
+002,Banana,8.0
+003,Orange,12.5
+004,Mango,15.0
+005,Pineapple,20.0
+006,Watermelon,25.0
+007,Grapes,18.0
+008,Strawberry,30.0
+009,Kiwi,22.0
+010,Peach,14.0
+pb,Plastic Bag,1
